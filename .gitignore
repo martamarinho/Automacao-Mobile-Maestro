@@ -1,0 +1,6 @@
+maestro/bin/
+maestro/lib/
+samples/
+*.apk
+*.zip
+*.jar

@@ -1,0 +1,57 @@
+appId: com.qazandoqafood
+---
+- launchApp:
+    clearState: true
+
+- extendedWaitUntil:
+    visible: "E-mail"
+    timeout: 30000
+- tapOn:
+    id: "email"
+- inputText: "teste@teste.com"
+- tapOn:
+    id: "password"
+- inputText: 123456
+- tapOn:
+    id: "login-button"
+
+- tapOn: "Selecione seu endereço..."
+- tapOn: "PERMITIR"
+
+- tapOn: "Pastelaria da Maria"
+
+- assertVisible: "Pastel de carne"
+- tapOn: "Pastel de carne" 
+- tapOn:
+    point: 19%,39%
+- tapOn:
+    id: "add-item-buttom"
+
+
+- tapOn:
+    id: "open-cart-button"
+
+- tapOn: "confirm-order-button"
+- tapOn: "do-order-button"
+- tapOn: "OK"
+- scrollUntilVisible:
+    element:
+      text: "Dinheiro"
+
+- tapOn: "Dinheiro"
+
+- tapOn: "FAZER PEDIDO"
+- assertVisible: "O pedido está sendo preparado e logo sairá para a entrega"
+
+
+
+
+
+
+
+
+
+
+
+
+
